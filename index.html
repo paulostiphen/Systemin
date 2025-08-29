@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SystemIN - Tela Inicial</title>
+  <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+  <!-- LOGOS GIRANDO AO FUNDO -->
+  <div class="floating-logos">
+    <img src="logo.png" alt="Logo SystemIN girando" class="floating-logo" data-i="1">
+  </div>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="conteudo-principal">
+
+    <!-- TELA HERO -->
+    <section id="hero" aria-labelledby="system-info-title">
+      <h1 id="system-info-title">SystemIN Info</h1>
+      <p>Descubra todas as funcionalidades do sistema de registro de aulas e presença</p>
+
+      <!-- Ícone de scroll -->
+      <a href="#doc-card" class="scroll-down" aria-label="Ir para a seção de documentação"></a>
+    </section>
+
+    <!-- SEÇÃO: DESENVOLVEDORES -->
+    <section id="developers" class="dev-section" aria-labelledby="dev-title">
+      <h2 id="dev-title" class="dev-title">Equipe de Desenvolvimento</h2>
+
+      <div class="developers-cards-container">
+
+        <!-- Card 1 -->
+        <article class="developer-card">
+          <img src="paulo.jpg" alt="Foto de Paulo Stiphen" class="developer-photo">
+          <h3>Paulo Stiphen</h3>
+          <p>Criador do site SystemIN, responsável pelo design e estrutura geral do projeto.</p>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="developer-card">
+          <img src="isabeli.jpg" alt="Foto de Isabeli Ferreira" class="developer-photo">
+          <h3>Isabeli Ferreira</h3>
+          <p>Criadora do forms e responsável pela integração com banco de dados e planilha.</p>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="developer-card">
+          <img src="geovanna.jpg" alt="Foto de Geovanna Kruger" class="developer-photo">
+          <h3>Geovanna Kruger</h3>
+          <p>Criadora do forms e responsável pela integração com banco de dados e planilha.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- DOCUMENTAÇÃO -->
+    <section id="doc-card" aria-labelledby="doc-title">
+      <h2 id="doc-title">Documentação Completa</h2>
+      <p>Clique no botão para acessar a documentação completa do sistema</p>
+      <button id="go-to-doc" type="button">Ir para Documentação</button>
+    </section>
+
+  </main>
+
+  <!-- FLASH EXPLOSÃO -->
+  <div id="flash" class="flash" hidden></div>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>&copy; 2025 <strong>SystemIN</strong> - Todos os direitos reservados.</p>
+      <p>Desenvolvido por <strong>SystemIN Dev Team</strong></p>
+    </div>
+  </footer>
+
+  <script src="script1.js"></script>
+</body>
+
+</html>

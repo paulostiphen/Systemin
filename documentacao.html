@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Documentação | SystemIN</title>
+  <link rel="stylesheet" href="style2.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+  <button id="menu-toggle" class="hamburger" aria-label="Abrir menu">&#9776;</button>
+
+  <div class="page-wrapper">
+    <!-- menu lateral -->
+    <aside id="sidebar">
+      <div class="logo">
+        <h1>SystemIN Info</h1>
+      </div>
+
+      <nav>
+        <details class="folder">
+          <summary>Administrador <span class="arrow">›</span></summary>
+          <details class="folder">
+            <summary>Config <span class="arrow">›</span></summary>
+
+            <details class="folder">
+              <summary>NavBar <span class="arrow">›</span></summary>
+              <li class="sub-item" data-id="navbar">Navbar</li>
+              <li class="sub-item" data-id="navbar-cabecalho">Cabeçalho</li>
+              <li class="sub-item" data-id="navbar-pergunta">Pergunta</li>
+              <li class="sub-item" data-id="navbar-texto">Texto</li>
+              <li class="sub-item" data-id="navbar-imagem-cabecalho">Imagem do Cabeçalho</li>
+              <li class="sub-item" data-id="navbar-decorar-formulario">Decorar o Formulário</li>
+              <li class="sub-item" data-id="navbar-modo-visualizacao">Modo de Visualização</li>
+              <li class="sub-item" data-id="navbar-desfazer-refazer">Desfazer / Refazer Ação</li>
+              <li class="sub-item" data-id="navbar-copiar-link">Copiar Link do Participante</li>
+              <li class="sub-item" data-id="navbar-compartilhar-formulario">Compartilhar Formulário</li>
+
+
+              <details class="folder">
+                <summary>Turma <span class="arrow">›</span></summary>
+                <div class="sub-item" data-id="turma-cadastrar">Cadastrar</div>
+                <div class="sub-item" data-id="turma-remover">Remover</div>
+              </details>
+      </nav>
+
+
+
+      <nav>
+        <details class="folder">
+          <summary>Coordenação <span class="arrow">›</span></summary>
+          <div class="sub-item" data-id="coordenacao-visualizacao">Visualização de dados</div>
+        </details>
+      </nav>
+
+      <nav>
+        <details class="folder">
+          <summary>Representantes <span class="arrow">›</span></summary>
+          <div class="sub-item" data-id="representantes-form">Abrir e Preencher o Formulário</div>
+        </details>
+      </nav>
+    </aside>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main id="conteudo" class="documento">
+      <!-- Conteúdo inicial -->
+      <h1>Apresentação do Sistema</h1>
+      <p>
+        Este projeto foi desenvolvido para oferecer uma solução prática e eficiente aos estudantes representantes das
+        turmas do CentroWEG, permitindo o registro simples e organizado dos acontecimentos de cada aula — como o
+        conteúdo ministrado, a realização efetiva da aula e eventuais ausências do professor.
+      </p>
+
+      <h2>Público-Alvo</h2>
+      <p>Administradores, coordenadores e representantes de turma do CTW.</p>
+
+      <h2>Objetivo do Manual</h2>
+      <p>
+        Este documento apresenta o Manual do Usuário, com orientações detalhadas para administradores, coordenadores e
+        usuários comuns sobre a correta utilização do sistema.
+      </p>
+
+
+      <!-- botão voltar -->
+      <div style="margin:1rem;">
+        <a href="index.html" class="botao-voltar" aria-label="Voltar">
+          <i class="fas fa-arrow-left"></i>
+        </a>
+      </div>
+    </main> <!-- fim conteudo -->
+
+  </div> <!-- fim page-wrapper -->
+
+  <!-- Overlay de imagem (inicialmente oculto) -->
+  <div id="img-overlay" aria-hidden="true" class="hidden">
+    <button id="close-overlay" aria-label="Fechar imagem">&times;</button>
+    <img id="overlay-img" alt="Visualização">
+  </div>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p>&copy; 2025 SystemIN - Todos os direitos reservados.</p>
+      <p>Desenvolvido por <strong>SystemIN Dev Team</strong></p>
+    </div>
+  </footer>
+
+  <script src="script2.js"></script>
+</body>
+
+</html>
